@@ -4,6 +4,7 @@ Lab 1: Lexer and Parser
 
 Lab Overview
 In these series of labs in this course, your job is to design and implement a compiler from scratch, called Tiger, for the MiniJava programming language. MiniJava is a non-trivial subset of the Java programming language, which is described in the appendix of the Tiger book. Meanwhile, you will use Java as the implementation programming language (so we are following the famous chicken and egg tradition in compiler design history). At the end of this course, you'll learn in depth how to implement a compiler for a modern OO language like Java, using Java. 
+
 There are six labs and a final project planned: 
 
 Lab 1: lexer and parser. In this lab, you'll design and implement a front-end (a lexer and a parser) for Tiger; 
